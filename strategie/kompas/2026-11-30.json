@@ -1,0 +1,101 @@
+{
+ "date": "2026-11-30",
+ "initial": false,
+ "targets": [
+  {
+   "tic": "WIG20",
+   "name": "WIG20",
+   "weight": 1.0
+  }
+ ],
+ "chips": [
+  "WIG20"
+ ],
+ "headline": {
+  "pl": "Pozycja: WIG20",
+  "en": "Position: WIG20"
+ },
+ "why": {
+  "pl": "Sygnał Kompasu",
+  "en": "Compass signal"
+ },
+ "exit_reasons": {
+  "WIG20": {
+   "pl": "zmiana sygnału Kompasu",
+   "en": "Compass signal change"
+  },
+  "MWIG40": {
+   "pl": "zmiana sygnału Kompasu",
+   "en": "Compass signal change"
+  },
+  "SWIG80": {
+   "pl": "zmiana sygnału Kompasu",
+   "en": "Compass signal change"
+  }
+ },
+ "chart": {
+  "unit": "%",
+  "rows": [
+   [
+    "WIG20",
+    24.1
+   ],
+   [
+    "mWIG40",
+    20.7
+   ],
+   [
+    "sWIG80",
+    -6.6
+   ]
+  ],
+  "title": {
+   "pl": "Momentum indeksów (śr. 6M i 12M)",
+   "en": "Index momentum (avg 6M and 12M)"
+  },
+  "sub": {
+   "pl": "Im wyżej, tym silniejszy segment rynku.",
+   "en": "The higher the bar, the stronger the market segment."
+  }
+ },
+ "data": {
+  "rows": [
+   {
+    "key": "WIG20",
+    "name": "WIG20",
+    "etf": "ETFBW20TR",
+    "close": 4106.64,
+    "r6": 0.11382819450170345,
+    "r12": 0.3679862489839971,
+    "mom": 0.24090722174285029,
+    "sma10": 3795.5690000000004,
+    "vs_sma": 0.08195635489698638,
+    "trend_ok": true
+   },
+   {
+    "key": "MWIG40",
+    "name": "mWIG40",
+    "etf": "ETFBM40TR",
+    "close": 10589.86,
+    "r6": 0.10026805751807855,
+    "r12": 0.31292873765006224,
+    "mom": 0.2065983975840704,
+    "sma10": 9812.787,
+    "vs_sma": 0.07918983668961732,
+    "trend_ok": true
+   },
+   {
+    "key": "SWIG80",
+    "name": "sWIG80",
+    "etf": "ETFBS80TR",
+    "close": 28648.3,
+    "r6": -0.10944138299992134,
+    "r12": -0.02296792552698057,
+    "mom": -0.06620465426345096,
+    "sma10": 30548.077,
+    "vs_sma": -0.062189741108744756,
+    "trend_ok": false
+   }
+  ]
+ }
+}
