@@ -18,38 +18,10 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 87905.30923999997,
- "processed_through": "2026-11-30",
+ "cash": 90394.22143999998,
+ "processed_through": "2026-12-01",
  "orders": [],
  "positions": [
-  {
-   "tic": "PCO",
-   "name": "Pepco Group",
-   "shares": 51,
-   "shares0": 102,
-   "entry": 48.9,
-   "entry_date": "2026-11-12",
-   "stop": 48.9,
-   "stop0": 46.4,
-   "c1": 51.1,
-   "c2": 53.5,
-   "c1_done": true,
-   "cost": 4997.7756,
-   "realized": 2600.8878,
-   "legs": [
-    {
-     "date": "2026-11-16",
-     "qty": 51,
-     "price": 51.1,
-     "reason": "cel 1"
-    }
-   ],
-   "last_close": 49.26,
-   "last_date": "2026-11-30",
-   "score": 60.0,
-   "cls": "B",
-   "report": "2026-11-12"
-  },
   {
    "tic": "BDX",
    "name": "Budimex",
@@ -65,8 +37,8 @@
    "cost": 4539.06,
    "realized": 0.0,
    "legs": [],
-   "last_close": 763.6,
-   "last_date": "2026-11-30",
+   "last_close": 776.8,
+   "last_date": "2026-12-01",
    "score": 62.0,
    "cls": "B",
    "report": "2026-11-12"
@@ -86,8 +58,8 @@
    "cost": 4989.358800000001,
    "realized": 0.0,
    "legs": [],
-   "last_close": 37.07,
-   "last_date": "2026-11-30",
+   "last_close": 36.93,
+   "last_date": "2026-12-01",
    "score": 60.0,
    "cls": "B",
    "report": "2026-11-16"
@@ -213,6 +185,39 @@
    "score": 67.0,
    "cls": "B",
    "report": "2026-11-10"
+  },
+  {
+   "tic": "PCO",
+   "name": "Pepco Group",
+   "shares": 102,
+   "entry": 48.9,
+   "entry_date": "2026-11-12",
+   "exit_date": "2026-12-01",
+   "exit_reason": "stop na wejściu",
+   "stop0": 46.4,
+   "c1": 51.1,
+   "c2": 53.5,
+   "pnl": 92.02,
+   "pnl_pct": 1.84,
+   "r": 0.36,
+   "days": 19,
+   "legs": [
+    {
+     "date": "2026-11-16",
+     "qty": 51,
+     "price": 51.1,
+     "reason": "cel 1"
+    },
+    {
+     "date": "2026-12-01",
+     "qty": 51,
+     "price": 48.9,
+     "reason": "stop na wejściu"
+    }
+   ],
+   "score": 60.0,
+   "cls": "B",
+   "report": "2026-11-12"
   }
  ],
  "equity": [
@@ -305,6 +310,12 @@
    "equity": 99781.2,
    "cash": 87905.31,
    "invested": 11875.89
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 99818.99,
+   "cash": 90394.22,
+   "invested": 9424.77
   }
  ],
  "log": [
@@ -423,6 +434,10 @@
   {
    "date": "2026-11-20",
    "text": "Sprzedaż PKO: 21 szt. po 116.18 (stop na wejściu (luka))"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Sprzedaż PCO: 51 szt. po 48.9 (stop na wejściu)"
   }
  ],
  "next_id": 12
