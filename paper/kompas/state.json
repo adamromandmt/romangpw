@@ -11,37 +11,8 @@
  },
  "start_date": "2026-11-06",
  "cash": 0.3600191979930969,
- "processed_through": "2026-12-01",
- "pending": {
-  "signal_date": "2026-12-01",
-  "targets": [
-   {
-    "tic": "WIG20",
-    "name": "WIG20",
-    "weight": 1.0
-   }
-  ],
-  "waited": 0,
-  "why": {
-   "pl": "Sygnał Kompasu",
-   "en": "Compass signal"
-  },
-  "size_factor": 1.0,
-  "exit_reasons": {
-   "WIG20": {
-    "pl": "zmiana sygnału Kompasu",
-    "en": "Compass signal change"
-   },
-   "MWIG40": {
-    "pl": "zmiana sygnału Kompasu",
-    "en": "Compass signal change"
-   },
-   "SWIG80": {
-    "pl": "zmiana sygnału Kompasu",
-    "en": "Compass signal change"
-   }
-  }
- },
+ "processed_through": "2026-12-02",
+ "pending": null,
  "orders": [],
  "positions": [
   {
@@ -51,8 +22,8 @@
    "entry": 4140.17,
    "entry_date": "2026-11-09",
    "cost": 99999.639980802,
-   "last_close": 4195.32,
-   "last_date": "2026-12-01",
+   "last_close": 4202.44,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": null
@@ -178,6 +149,13 @@
    "cash": 0.36,
    "invested": 101129.45,
    "bench": 4195.32
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 101301.44,
+   "cash": 0.36,
+   "invested": 101301.08,
+   "bench": 4202.44
   }
  ],
  "log": [

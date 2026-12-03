@@ -10,97 +10,9 @@
   "max_hold_sessions": 40
  },
  "start_date": "2026-11-06",
- "cash": 4581.9699200000105,
- "processed_through": "2026-12-01",
- "pending": {
-  "signal_date": "2026-12-01",
-  "targets": [
-   {
-    "tic": "ASB",
-    "name": "ASBIS",
-    "weight": 1.0,
-    "sector": "it"
-   },
-   {
-    "tic": "DIG",
-    "name": "DIGITANET",
-    "weight": 1.0,
-    "sector": "uslugi"
-   },
-   {
-    "tic": "CAR",
-    "name": "INTERCARS",
-    "weight": 1.0,
-    "sector": "motoryzacja"
-   },
-   {
-    "tic": "PCO",
-    "name": "PEPCO",
-    "weight": 1.0,
-    "sector": "handel"
-   },
-   {
-    "tic": "ALE",
-    "name": "ALLEGRO",
-    "weight": 1.0,
-    "sector": "handel"
-   },
-   {
-    "tic": "OPL",
-    "name": "ORANGEPL",
-    "weight": 1.0,
-    "sector": "media"
-   },
-   {
-    "tic": "BFT",
-    "name": "BENEFIT",
-    "weight": 1.0,
-    "sector": "uslugi"
-   },
-   {
-    "tic": "APR",
-    "name": "AUTOPARTN",
-    "weight": 1.0,
-    "sector": "motoryzacja"
-   },
-   {
-    "tic": "GPW",
-    "name": "GPW",
-    "weight": 1.0,
-    "sector": "fin"
-   },
-   {
-    "tic": "EBP",
-    "name": "ERSTEPL",
-    "weight": 1.0,
-    "sector": "banki"
-   },
-   {
-    "tic": "PKO",
-    "name": "PKOBP",
-    "weight": 1.0,
-    "sector": "banki"
-   },
-   {
-    "tic": "KTY",
-    "name": "KETY",
-    "weight": 1.0,
-    "sector": "przemysl"
-   }
-  ],
-  "waited": 0,
-  "why": {
-   "pl": "Sygnał Pędu",
-   "en": "Momentum signal"
-  },
-  "size_factor": 1.0,
-  "exit_reasons": {
-   "XTB": {
-    "pl": "wypadła z rankingu Pędu",
-    "en": "dropped from the Momentum ranking"
-   }
-  }
- },
+ "cash": 3318.882560000011,
+ "processed_through": "2026-12-02",
+ "pending": null,
  "orders": [],
  "positions": [
   {
@@ -110,8 +22,8 @@
    "entry": 155.0,
    "entry_date": "2026-11-09",
    "cost": 8231.43,
-   "last_close": 162.4,
-   "last_date": "2026-12-01",
+   "last_close": 157.6,
+   "last_date": "2026-12-02",
    "divs": 72.61,
    "stop": null,
    "sector": "it"
@@ -123,24 +35,11 @@
    "entry": 296.2,
    "entry_date": "2026-11-09",
    "cost": 8310.1872,
-   "last_close": 288.0,
-   "last_date": "2026-12-01",
+   "last_close": 286.8,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "uslugi"
-  },
-  {
-   "tic": "XTB",
-   "name": "XTB",
-   "shares": 62,
-   "entry": 133.8,
-   "entry_date": "2026-11-09",
-   "cost": 8312.1912,
-   "last_close": 115.66,
-   "last_date": "2026-12-01",
-   "divs": 0.0,
-   "stop": null,
-   "sector": "fin"
   },
   {
    "tic": "BFT",
@@ -149,8 +48,8 @@
    "entry": 6115.0,
    "entry_date": "2026-11-09",
    "cost": 6127.23,
-   "last_close": 6975.0,
-   "last_date": "2026-12-01",
+   "last_close": 7060.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "uslugi"
@@ -162,8 +61,8 @@
    "entry": 28.0,
    "entry_date": "2026-11-09",
    "cost": 8332.632,
-   "last_close": 28.45,
-   "last_date": "2026-12-01",
+   "last_close": 28.6,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "motoryzacja"
@@ -175,8 +74,8 @@
    "entry": 789.8,
    "entry_date": "2026-11-09",
    "cost": 7913.796,
-   "last_close": 773.0,
-   "last_date": "2026-12-01",
+   "last_close": 752.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "banki"
@@ -188,8 +87,8 @@
    "entry": 1072.0,
    "entry_date": "2026-11-09",
    "cost": 7519.008,
-   "last_close": 1078.0,
-   "last_date": "2026-12-01",
+   "last_close": 1088.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "motoryzacja"
@@ -201,8 +100,8 @@
    "entry": 114.7,
    "entry_date": "2026-11-09",
    "cost": 8274.9168,
-   "last_close": 114.32,
-   "last_date": "2026-12-01",
+   "last_close": 114.68,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "banki"
@@ -214,8 +113,8 @@
    "entry": 16.5,
    "entry_date": "2026-11-09",
    "cost": 8332.632000000001,
-   "last_close": 17.185,
-   "last_date": "2026-12-01",
+   "last_close": 17.39,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "media"
@@ -227,8 +126,8 @@
    "entry": 48.27,
    "entry_date": "2026-11-09",
    "cost": 8319.04488,
-   "last_close": 49.27,
-   "last_date": "2026-12-01",
+   "last_close": 51.16,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "handel"
@@ -240,8 +139,8 @@
    "entry": 60.0,
    "entry_date": "2026-11-09",
    "cost": 8296.56,
-   "last_close": 69.33,
-   "last_date": "2026-12-01",
+   "last_close": 69.9,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "handel"
@@ -253,14 +152,44 @@
    "entry": 1251.0,
    "entry_date": "2026-11-09",
    "cost": 7521.012,
-   "last_close": 1288.0,
-   "last_date": "2026-12-01",
+   "last_close": 1254.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "przemysl"
+  },
+  {
+   "tic": "GPW",
+   "name": "GPW",
+   "shares": 81,
+   "entry": 103.8,
+   "entry_date": "2026-12-02",
+   "cost": 8424.6156,
+   "last_close": 105.0,
+   "last_date": "2026-12-02",
+   "divs": 0.0,
+   "stop": null,
+   "sector": "fin"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "tic": "XTB",
+   "name": "XTB",
+   "shares": 62,
+   "entry": 133.8,
+   "entry_date": "2026-11-09",
+   "event_date": null,
+   "exit": 115.74,
+   "exit_date": "2026-12-02",
+   "why_pl": "wypadła z rankingu Pędu",
+   "why_en": "dropped from the Momentum ranking",
+   "divs": 0.0,
+   "pnl": -1150.66,
+   "pnl_pct": -13.84,
+   "days": 23
+  }
+ ],
  "equity": [
   {
    "date": "2026-11-06",
@@ -380,6 +309,13 @@
    "cash": 4581.97,
    "invested": 97205.03,
    "bench": 4195.32
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 101888.52,
+   "cash": 3318.88,
+   "invested": 98569.64,
+   "bench": 4202.44
   }
  ],
  "log": [
@@ -457,6 +393,16 @@
    "date": "2026-12-01",
    "pl": "Sygnał: docelowy skład ASB, DIG, CAR, PCO, ALE, OPL, BFT, APR, GPW, EBP, PKO, KTY",
    "en": "Signal: target holdings ASB, DIG, CAR, PCO, ALE, OPL, BFT, APR, GPW, EBP, PKO, KTY"
+  },
+  {
+   "date": "2026-12-02",
+   "pl": "Sprzedaż XTB: 62 szt. po 115.74 (wypadła z rankingu Pędu)",
+   "en": "Sold XTB: 62 units at 115.74 (dropped from the Momentum ranking)"
+  },
+  {
+   "date": "2026-12-02",
+   "pl": "Kupno GPW: 81 szt. po 103.8",
+   "en": "Bought GPW: 81 units at 103.8"
   }
  ],
  "next_id": 1

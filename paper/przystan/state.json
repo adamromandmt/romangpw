@@ -11,7 +11,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 924.752199999991,
- "processed_through": "2026-12-01",
+ "processed_through": "2026-12-02",
  "pending": null,
  "orders": [],
  "positions": [
@@ -22,8 +22,8 @@
    "entry": 60.9,
    "entry_date": "2026-11-09",
    "cost": 9031.2264,
-   "last_close": 63.5,
-   "last_date": "2026-12-01",
+   "last_close": 63.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "deweloperzy"
@@ -35,8 +35,8 @@
    "entry": 73.0,
    "entry_date": "2026-11-09",
    "cost": 9070.104,
-   "last_close": 69.96,
-   "last_date": "2026-12-01",
+   "last_close": 70.3,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "fin"
@@ -49,7 +49,7 @@
    "entry_date": "2026-11-09",
    "cost": 8996.958,
    "last_close": 125.0,
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "banki"
@@ -61,8 +61,8 @@
    "entry": 411.0,
    "entry_date": "2026-11-09",
    "cost": 9060.084,
-   "last_close": 455.0,
-   "last_date": "2026-12-01",
+   "last_close": 460.5,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "budownictwo"
@@ -74,8 +74,8 @@
    "entry": 28.0,
    "entry_date": "2026-11-09",
    "cost": 9090.144,
-   "last_close": 28.5,
-   "last_date": "2026-12-01",
+   "last_close": 29.1,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "przemysl"
@@ -87,8 +87,8 @@
    "entry": 253.0,
    "entry_date": "2026-11-09",
    "cost": 8872.71,
-   "last_close": 239.0,
-   "last_date": "2026-12-01",
+   "last_close": 239.5,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "gry"
@@ -100,8 +100,8 @@
    "entry": 242.0,
    "entry_date": "2026-11-09",
    "cost": 8971.908,
-   "last_close": 236.5,
-   "last_date": "2026-12-01",
+   "last_close": 237.5,
+   "last_date": "2026-12-02",
    "divs": 271.95,
    "stop": null,
    "sector": "deweloperzy"
@@ -113,8 +113,8 @@
    "entry": 63.2,
    "entry_date": "2026-11-09",
    "cost": 9055.6752,
-   "last_close": 60.9,
-   "last_date": "2026-12-01",
+   "last_close": 61.1,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "chemia"
@@ -126,8 +126,8 @@
    "entry": 38.5,
    "entry_date": "2026-11-09",
    "cost": 9065.595,
-   "last_close": 40.05,
-   "last_date": "2026-12-01",
+   "last_close": 40.75,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "fin"
@@ -139,8 +139,8 @@
    "entry": 101.4,
    "entry_date": "2026-11-09",
    "cost": 9042.6492,
-   "last_close": 104.4,
-   "last_date": "2026-12-01",
+   "last_close": 108.0,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "handel"
@@ -152,8 +152,8 @@
    "entry": 8.0,
    "entry_date": "2026-11-09",
    "cost": 9090.144,
-   "last_close": 8.38,
-   "last_date": "2026-12-01",
+   "last_close": 8.48,
+   "last_date": "2026-12-02",
    "divs": 0.0,
    "stop": null,
    "sector": "deweloperzy"
@@ -279,6 +279,13 @@
    "cash": 924.75,
    "invested": 100472.51,
    "bench": 4195.32
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 102362.22,
+   "cash": 924.75,
+   "invested": 101437.47,
+   "bench": 4202.44
   }
  ],
  "log": [
