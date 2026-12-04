@@ -19,7 +19,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 90394.22143999998,
- "processed_through": "2026-12-01",
+ "processed_through": "2026-12-02",
  "orders": [],
  "positions": [
   {
@@ -37,8 +37,8 @@
    "cost": 4539.06,
    "realized": 0.0,
    "legs": [],
-   "last_close": 776.8,
-   "last_date": "2026-12-01",
+   "last_close": 767.2,
+   "last_date": "2026-12-02",
    "score": 62.0,
    "cls": "B",
    "report": "2026-11-12"
@@ -58,8 +58,8 @@
    "cost": 4989.358800000001,
    "realized": 0.0,
    "legs": [],
-   "last_close": 36.93,
-   "last_date": "2026-12-01",
+   "last_close": 36.86,
+   "last_date": "2026-12-02",
    "score": 60.0,
    "cls": "B",
    "report": "2026-11-16"
@@ -316,6 +316,12 @@
    "equity": 99818.99,
    "cash": 90394.22,
    "invested": 9424.77
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 99752.36,
+   "cash": 90394.22,
+   "invested": 9358.14
   }
  ],
  "log": [
