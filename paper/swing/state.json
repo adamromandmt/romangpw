@@ -18,8 +18,8 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 90394.22143999998,
- "processed_through": "2026-12-02",
+ "cash": 95028.93343999998,
+ "processed_through": "2026-12-04",
  "orders": [],
  "positions": [
   {
@@ -37,32 +37,11 @@
    "cost": 4539.06,
    "realized": 0.0,
    "legs": [],
-   "last_close": 767.2,
-   "last_date": "2026-12-02",
+   "last_close": 728.0,
+   "last_date": "2026-12-04",
    "score": 62.0,
    "cls": "B",
    "report": "2026-11-12"
-  },
-  {
-   "tic": "DNP",
-   "name": "Dino Polska",
-   "shares": 129,
-   "shares0": 129,
-   "entry": 38.6,
-   "entry_date": "2026-11-16",
-   "stop": 36.0,
-   "stop0": 36.0,
-   "c1": 40.2,
-   "c2": 42.6,
-   "c1_done": false,
-   "cost": 4989.358800000001,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 36.86,
-   "last_date": "2026-12-02",
-   "score": 60.0,
-   "cls": "B",
-   "report": "2026-11-16"
   }
  ],
  "closed": [
@@ -218,6 +197,33 @@
    "score": 60.0,
    "cls": "B",
    "report": "2026-11-12"
+  },
+  {
+   "tic": "DNP",
+   "name": "Dino Polska",
+   "shares": 129,
+   "entry": 38.6,
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-03",
+   "exit_reason": "stop",
+   "stop0": 36.0,
+   "c1": 40.2,
+   "c2": 42.6,
+   "pnl": -354.65,
+   "pnl_pct": -7.11,
+   "r": -1.06,
+   "days": 17,
+   "legs": [
+    {
+     "date": "2026-12-03",
+     "qty": 129,
+     "price": 36.0,
+     "reason": "stop"
+    }
+   ],
+   "score": 60.0,
+   "cls": "B",
+   "report": "2026-11-16"
   }
  ],
  "equity": [
@@ -322,6 +328,12 @@
    "equity": 99752.36,
    "cash": 90394.22,
    "invested": 9358.14
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 99396.93,
+   "cash": 95028.93,
+   "invested": 4368.0
   }
  ],
  "log": [
@@ -444,6 +456,10 @@
   {
    "date": "2026-12-01",
    "text": "Sprzedaż PCO: 51 szt. po 48.9 (stop na wejściu)"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Sprzedaż DNP: 129 szt. po 36 (stop)"
   }
  ],
  "next_id": 12
