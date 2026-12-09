@@ -534,7 +534,7 @@
 </url>
 <url>
 <loc>https://www.gpwradar.pl/en/news.html</loc>
-<lastmod>2026-12-07</lastmod>
+<lastmod>2026-12-09</lastmod>
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy.html"/>
@@ -678,6 +678,13 @@
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy/2026-12-07.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news/2026-12-07.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy/2026-12-07.html"/>
+</url>
+<url>
+<loc>https://www.gpwradar.pl/en/news/2026-12-09.html</loc>
+<lastmod>2026-12-09</lastmod>
+<xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy/2026-12-09.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news/2026-12-09.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy/2026-12-09.html"/>
 </url>
 <url>
 <loc>https://www.gpwradar.pl/en/portfolio-compass.html</loc>
@@ -961,7 +968,7 @@
 </url>
 <url>
 <loc>https://www.gpwradar.pl/newsy.html</loc>
-<lastmod>2026-12-07</lastmod>
+<lastmod>2026-12-09</lastmod>
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy.html"/>
@@ -1105,6 +1112,13 @@
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy/2026-12-07.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news/2026-12-07.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy/2026-12-07.html"/>
+</url>
+<url>
+<loc>https://www.gpwradar.pl/newsy/2026-12-09.html</loc>
+<lastmod>2026-12-09</lastmod>
+<xhtml:link rel="alternate" hreflang="pl" href="https://www.gpwradar.pl/newsy/2026-12-09.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.gpwradar.pl/en/news/2026-12-09.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.gpwradar.pl/newsy/2026-12-09.html"/>
 </url>
 <url>
 <loc>https://www.gpwradar.pl/ped-archiwum.html</loc>
