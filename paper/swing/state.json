@@ -18,32 +18,10 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 95028.93343999998,
- "processed_through": "2026-12-04",
+ "cash": 99340.29343999998,
+ "processed_through": "2026-12-07",
  "orders": [],
- "positions": [
-  {
-   "tic": "BDX",
-   "name": "Budimex",
-   "shares": 6,
-   "shares0": 6,
-   "entry": 755.0,
-   "entry_date": "2026-11-16",
-   "stop": 720.0,
-   "stop0": 720.0,
-   "c1": 790.0,
-   "c2": 814.0,
-   "c1_done": false,
-   "cost": 4539.06,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 728.0,
-   "last_date": "2026-12-04",
-   "score": 62.0,
-   "cls": "B",
-   "report": "2026-11-12"
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "tic": "DNP",
@@ -224,6 +202,33 @@
    "score": 60.0,
    "cls": "B",
    "report": "2026-11-16"
+  },
+  {
+   "tic": "BDX",
+   "name": "Budimex",
+   "shares": 6,
+   "entry": 755.0,
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-07",
+   "exit_reason": "stop",
+   "stop0": 720.0,
+   "c1": 790.0,
+   "c2": 814.0,
+   "pnl": -227.7,
+   "pnl_pct": -5.02,
+   "r": -1.08,
+   "days": 21,
+   "legs": [
+    {
+     "date": "2026-12-07",
+     "qty": 6,
+     "price": 720.0,
+     "reason": "stop"
+    }
+   ],
+   "score": 62.0,
+   "cls": "B",
+   "report": "2026-11-12"
   }
  ],
  "equity": [
@@ -334,6 +339,12 @@
    "equity": 99396.93,
    "cash": 95028.93,
    "invested": 4368.0
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 99340.29,
+   "cash": 99340.29,
+   "invested": 0
   }
  ],
  "log": [
@@ -460,6 +471,10 @@
   {
    "date": "2026-12-03",
    "text": "Sprzedaż DNP: 129 szt. po 36 (stop)"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Sprzedaż BDX: 6 szt. po 720 (stop)"
   }
  ],
  "next_id": 12
