@@ -11,7 +11,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 3318.882560000011,
- "processed_through": "2026-12-07",
+ "processed_through": "2026-12-08",
  "pending": null,
  "orders": [],
  "positions": [
@@ -22,8 +22,8 @@
    "entry": 155.0,
    "entry_date": "2026-11-09",
    "cost": 8231.43,
-   "last_close": 156.3,
-   "last_date": "2026-12-07",
+   "last_close": 150.1,
+   "last_date": "2026-12-08",
    "divs": 72.61,
    "stop": null,
    "sector": "it"
@@ -35,8 +35,8 @@
    "entry": 296.2,
    "entry_date": "2026-11-09",
    "cost": 8310.1872,
-   "last_close": 291.8,
-   "last_date": "2026-12-07",
+   "last_close": 291.2,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "uslugi"
@@ -48,8 +48,8 @@
    "entry": 6115.0,
    "entry_date": "2026-11-09",
    "cost": 6127.23,
-   "last_close": 6775.0,
-   "last_date": "2026-12-07",
+   "last_close": 6640.0,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "uslugi"
@@ -61,8 +61,8 @@
    "entry": 28.0,
    "entry_date": "2026-11-09",
    "cost": 8332.632,
-   "last_close": 28.95,
-   "last_date": "2026-12-07",
+   "last_close": 27.85,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "motoryzacja"
@@ -74,8 +74,8 @@
    "entry": 789.8,
    "entry_date": "2026-11-09",
    "cost": 7913.796,
-   "last_close": 754.4,
-   "last_date": "2026-12-07",
+   "last_close": 739.2,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "banki"
@@ -87,8 +87,8 @@
    "entry": 1072.0,
    "entry_date": "2026-11-09",
    "cost": 7519.008,
-   "last_close": 1084.0,
-   "last_date": "2026-12-07",
+   "last_close": 1068.0,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "motoryzacja"
@@ -100,8 +100,8 @@
    "entry": 114.7,
    "entry_date": "2026-11-09",
    "cost": 8274.9168,
-   "last_close": 111.74,
-   "last_date": "2026-12-07",
+   "last_close": 109.48,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "banki"
@@ -113,8 +113,8 @@
    "entry": 16.5,
    "entry_date": "2026-11-09",
    "cost": 8332.632000000001,
-   "last_close": 17.45,
-   "last_date": "2026-12-07",
+   "last_close": 17.1,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "media"
@@ -126,8 +126,8 @@
    "entry": 48.27,
    "entry_date": "2026-11-09",
    "cost": 8319.04488,
-   "last_close": 53.1,
-   "last_date": "2026-12-07",
+   "last_close": 53.02,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "handel"
@@ -139,8 +139,8 @@
    "entry": 60.0,
    "entry_date": "2026-11-09",
    "cost": 8296.56,
-   "last_close": 71.12,
-   "last_date": "2026-12-07",
+   "last_close": 70.19,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "handel"
@@ -153,7 +153,7 @@
    "entry_date": "2026-11-09",
    "cost": 7521.012,
    "last_close": 1239.0,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "przemysl"
@@ -165,8 +165,8 @@
    "entry": 103.8,
    "entry_date": "2026-12-02",
    "cost": 8424.6156,
-   "last_close": 103.5,
-   "last_date": "2026-12-07",
+   "last_close": 102.0,
+   "last_date": "2026-12-08",
    "divs": 0.0,
    "stop": null,
    "sector": "fin"
@@ -337,6 +337,13 @@
    "cash": 3318.88,
    "invested": 98564.79,
    "bench": 4208.02
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 100209.85,
+   "cash": 3318.88,
+   "invested": 96890.97,
+   "bench": 4138.85
   }
  ],
  "log": [
