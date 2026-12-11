@@ -19,7 +19,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 99340.29343999998,
- "processed_through": "2026-12-07",
+ "processed_through": "2026-12-09",
  "orders": [],
  "positions": [],
  "closed": [
@@ -342,6 +342,12 @@
   },
   {
    "date": "2026-12-07",
+   "equity": 99340.29,
+   "cash": 99340.29,
+   "invested": 0
+  },
+  {
+   "date": "2026-12-09",
    "equity": 99340.29,
    "cash": 99340.29,
    "invested": 0
