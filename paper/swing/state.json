@@ -19,8 +19,26 @@
  },
  "start_date": "2026-11-06",
  "cash": 99340.29343999998,
- "processed_through": "2026-12-09",
- "orders": [],
+ "processed_through": "2026-12-10",
+ "orders": [
+  {
+   "id": 12,
+   "tic": "ALE",
+   "name": "Allegro",
+   "shares": 72,
+   "limit": 68.6,
+   "zone_lo": 66.6,
+   "stop": 65.0,
+   "c1": 71.5,
+   "c2": 75.0,
+   "score": 63.0,
+   "cls": "B",
+   "report": "2026-12-14",
+   "valid_from": "2026-12-14",
+   "expires": "2026-12-20",
+   "checked_through": null
+  }
+ ],
  "positions": [],
  "closed": [
   {
@@ -351,6 +369,12 @@
    "equity": 99340.29,
    "cash": 99340.29,
    "invested": 0
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 99340.29,
+   "cash": 99340.29,
+   "invested": 0
   }
  ],
  "log": [
@@ -481,7 +505,11 @@
   {
    "date": "2026-12-07",
    "text": "Sprzedaż BDX: 6 szt. po 720 (stop)"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Zlecenie kupna ALE: 72 szt., limit 68.6, stop 65, C1 71.5, C2 75 (suma 63, klasa B)"
   }
  ],
- "next_id": 12
+ "next_id": 13
 }
