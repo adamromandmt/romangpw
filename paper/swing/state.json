@@ -19,7 +19,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 99340.29343999998,
- "processed_through": "2026-12-10",
+ "processed_through": "2026-12-11",
  "orders": [
   {
    "id": 12,
@@ -36,6 +36,23 @@
    "report": "2026-12-14",
    "valid_from": "2026-12-14",
    "expires": "2026-12-20",
+   "checked_through": null
+  },
+  {
+   "id": 13,
+   "tic": "CDR",
+   "name": "CD Projekt",
+   "shares": 16,
+   "limit": 299.0,
+   "zone_lo": 293.0,
+   "stop": 281.0,
+   "c1": 312.0,
+   "c2": 332.0,
+   "score": 60.0,
+   "cls": "A",
+   "report": "2026-12-15",
+   "valid_from": "2026-12-15",
+   "expires": "2026-12-21",
    "checked_through": null
   }
  ],
@@ -375,6 +392,12 @@
    "equity": 99340.29,
    "cash": 99340.29,
    "invested": 0
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 99340.29,
+   "cash": 99340.29,
+   "invested": 0
   }
  ],
  "log": [
@@ -509,7 +532,11 @@
   {
    "date": "2026-12-14",
    "text": "Zlecenie kupna ALE: 72 szt., limit 68.6, stop 65, C1 71.5, C2 75 (suma 63, klasa B)"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Zlecenie kupna CDR: 16 szt., limit 299, stop 281, C1 312, C2 332 (suma 60, klasa A)"
   }
  ],
- "next_id": 13
+ "next_id": 14
 }
