@@ -11,7 +11,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 0.3600191979930969,
- "processed_through": "2026-12-11",
+ "processed_through": "2026-12-15",
  "pending": null,
  "orders": [],
  "positions": [
@@ -22,8 +22,8 @@
    "entry": 4140.17,
    "entry_date": "2026-11-09",
    "cost": 99999.639980802,
-   "last_close": 4007.53,
-   "last_date": "2026-12-11",
+   "last_close": 3970.86,
+   "last_date": "2026-12-15",
    "divs": 0.0,
    "stop": null,
    "sector": null
@@ -205,6 +205,20 @@
    "cash": 0.36,
    "invested": 96602.71,
    "bench": 4007.53
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 97511.84,
+   "cash": 0.36,
+   "invested": 97511.48,
+   "bench": 4045.23
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 95719.13,
+   "cash": 0.36,
+   "invested": 95718.77,
+   "bench": 3970.86
   }
  ],
  "log": [

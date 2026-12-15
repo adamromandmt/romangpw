@@ -11,7 +11,7 @@
  },
  "start_date": "2026-11-06",
  "cash": 100000.0,
- "processed_through": "2026-12-11",
+ "processed_through": "2026-12-15",
  "pending": null,
  "orders": [],
  "positions": [],
@@ -191,6 +191,20 @@
    "cash": 100000.0,
    "invested": 0,
    "bench": 4007.53
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 100000.0,
+   "cash": 100000.0,
+   "invested": 0,
+   "bench": 4045.23
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 100000.0,
+   "cash": 100000.0,
+   "invested": 0,
+   "bench": 3970.86
   }
  ],
  "log": [
