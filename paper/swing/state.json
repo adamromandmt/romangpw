@@ -18,45 +18,88 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 99340.29343999998,
- "processed_through": "2026-12-11",
+ "cash": 89597.64703999998,
+ "processed_through": "2026-12-15",
  "orders": [
   {
-   "id": 12,
-   "tic": "ALE",
-   "name": "Allegro",
-   "shares": 72,
-   "limit": 68.6,
-   "zone_lo": 66.6,
-   "stop": 65.0,
-   "c1": 71.5,
-   "c2": 75.0,
-   "score": 63.0,
-   "cls": "B",
-   "report": "2026-12-14",
-   "valid_from": "2026-12-14",
-   "expires": "2026-12-20",
+   "id": 14,
+   "tic": "APR",
+   "name": "Auto Partner",
+   "shares": 167,
+   "limit": 29.8,
+   "zone_lo": 28.9,
+   "stop": 27.3,
+   "c1": 31.95,
+   "c2": 34.0,
+   "score": 62.0,
+   "cls": "A",
+   "report": "2026-12-16",
+   "valid_from": "2026-12-16",
+   "expires": "2026-12-22",
    "checked_through": null
   },
   {
-   "id": 13,
-   "tic": "CDR",
-   "name": "CD Projekt",
-   "shares": 16,
-   "limit": 299.0,
-   "zone_lo": 293.0,
-   "stop": 281.0,
-   "c1": 312.0,
-   "c2": 332.0,
+   "id": 15,
+   "tic": "ACP",
+   "name": "Asseco Poland",
+   "shares": 20,
+   "limit": 244.0,
+   "zone_lo": 238.0,
+   "stop": 231.5,
+   "c1": 254.0,
+   "c2": 268.0,
    "score": 60.0,
-   "cls": "A",
-   "report": "2026-12-15",
-   "valid_from": "2026-12-15",
-   "expires": "2026-12-21",
+   "cls": "B",
+   "report": "2026-12-16",
+   "valid_from": "2026-12-16",
+   "expires": "2026-12-22",
    "checked_through": null
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "tic": "ALE",
+   "name": "Allegro",
+   "shares": 72,
+   "shares0": 72,
+   "entry": 68.6,
+   "entry_date": "2026-12-14",
+   "stop": 65.0,
+   "stop0": 65.0,
+   "c1": 71.5,
+   "c2": 75.0,
+   "c1_done": false,
+   "cost": 4949.078399999999,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 71.04,
+   "last_date": "2026-12-15",
+   "score": 63.0,
+   "cls": "B",
+   "report": "2026-12-14"
+  },
+  {
+   "tic": "CDR",
+   "name": "CD Projekt",
+   "shares": 16,
+   "shares0": 16,
+   "entry": 299.0,
+   "entry_date": "2026-12-15",
+   "stop": 281.0,
+   "stop0": 281.0,
+   "c1": 312.0,
+   "c2": 332.0,
+   "c1_done": false,
+   "cost": 4793.568,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 302.0,
+   "last_date": "2026-12-15",
+   "score": 60.0,
+   "cls": "A",
+   "report": "2026-12-15"
+  }
+ ],
  "closed": [
   {
    "tic": "DNP",
@@ -398,6 +441,12 @@
    "equity": 99340.29,
    "cash": 99340.29,
    "invested": 0
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 99544.53,
+   "cash": 89597.65,
+   "invested": 9946.88
   }
  ],
  "log": [
@@ -536,7 +585,23 @@
   {
    "date": "2026-12-15",
    "text": "Zlecenie kupna CDR: 16 szt., limit 299, stop 281, C1 312, C2 332 (suma 60, klasa A)"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Kupno ALE: 72 szt. po 68.6 (limit 68.6, stop 65)"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Kupno CDR: 16 szt. po 299 (limit 299, stop 281)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Zlecenie kupna APR: 167 szt., limit 29.8, stop 27.3, C1 31.95, C2 34 (suma 62, klasa A)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Zlecenie kupna ACP: 20 szt., limit 244, stop 231.5, C1 254, C2 268 (suma 60, klasa B)"
   }
  ],
- "next_id": 14
+ "next_id": 16
 }
