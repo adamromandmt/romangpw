@@ -182,11 +182,13 @@
  "repaired_bars": 0,
  "resolvable": 156,
  "rows_min": 98,
- "run_utc": "2026-12-15T20:17:12Z",
- "sessions_fetched_now": 3,
+ "run_utc": "2026-12-16T12:19:59Z",
+ "sessions_fetched_now": 1,
  "sessions_known": 287,
  "sessions_pending": 0,
- "sessions_without_file_now": [],
+ "sessions_without_file_now": [
+  "2026-12-16"
+ ],
  "short_history_under_200": [
   "NWA",
   "SPH"
