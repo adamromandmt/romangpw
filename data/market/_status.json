@@ -6,7 +6,9 @@
  "calendar_gaps": 0,
  "calendar_gaps_sample": [],
  "coverage": 0.987,
- "errors": [],
+ "errors": [
+  "2026-12-17: URLError: <urlopen error timed out>"
+ ],
  "failed": {
   "KVT": "bez obrotu w najnowszej sesji (ostatni wiersz 2026-12-11)",
   "NWA": "bez obrotu w najnowszej sesji (ostatni wiersz 2026-12-15)"
@@ -180,12 +182,12 @@
  "repaired_bars": 0,
  "resolvable": 156,
  "rows_min": 98,
- "run_utc": "2026-12-17T07:12:29Z",
- "sessions_fetched_now": 2,
+ "run_utc": "2026-12-18T06:34:07Z",
+ "sessions_fetched_now": 1,
  "sessions_known": 288,
  "sessions_pending": 0,
  "sessions_without_file_now": [
-  "2026-12-17"
+  "2026-12-18"
  ],
  "short_history_under_200": [
   "NWA",
