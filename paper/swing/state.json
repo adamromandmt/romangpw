@@ -18,62 +18,34 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 89597.64703999998,
- "processed_through": "2026-12-15",
- "orders": [
-  {
-   "id": 14,
-   "tic": "APR",
-   "name": "Auto Partner",
-   "shares": 167,
-   "limit": 29.8,
-   "zone_lo": 28.9,
-   "stop": 27.3,
-   "c1": 31.95,
-   "c2": 34.0,
-   "score": 62.0,
-   "cls": "A",
-   "report": "2026-12-16",
-   "valid_from": "2026-12-16",
-   "expires": "2026-12-22",
-   "checked_through": null
-  },
-  {
-   "id": 15,
-   "tic": "ACP",
-   "name": "Asseco Poland",
-   "shares": 20,
-   "limit": 244.0,
-   "zone_lo": 238.0,
-   "stop": 231.5,
-   "c1": 254.0,
-   "c2": 268.0,
-   "score": 60.0,
-   "cls": "B",
-   "report": "2026-12-16",
-   "valid_from": "2026-12-16",
-   "expires": "2026-12-22",
-   "checked_through": null
-  }
- ],
+ "cash": 82290.18583999999,
+ "processed_through": "2026-12-16",
+ "orders": [],
  "positions": [
   {
    "tic": "ALE",
    "name": "Allegro",
-   "shares": 72,
+   "shares": 36,
    "shares0": 72,
    "entry": 68.6,
    "entry_date": "2026-12-14",
-   "stop": 65.0,
+   "stop": 68.6,
    "stop0": 65.0,
    "c1": 71.5,
    "c2": 75.0,
-   "c1_done": false,
+   "c1_done": true,
    "cost": 4949.078399999999,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 71.04,
-   "last_date": "2026-12-15",
+   "realized": 2568.852,
+   "legs": [
+    {
+     "date": "2026-12-16",
+     "qty": 36,
+     "price": 71.5,
+     "reason": "cel 1"
+    }
+   ],
+   "last_close": 70.32,
+   "last_date": "2026-12-16",
    "score": 63.0,
    "cls": "B",
    "report": "2026-12-14"
@@ -93,11 +65,53 @@
    "cost": 4793.568,
    "realized": 0.0,
    "legs": [],
-   "last_close": 302.0,
-   "last_date": "2026-12-15",
+   "last_close": 293.2,
+   "last_date": "2026-12-16",
    "score": 60.0,
    "cls": "A",
    "report": "2026-12-15"
+  },
+  {
+   "tic": "APR",
+   "name": "Auto Partner",
+   "shares": 167,
+   "shares0": 167,
+   "entry": 29.8,
+   "entry_date": "2026-12-16",
+   "stop": 27.3,
+   "stop0": 27.3,
+   "c1": 31.95,
+   "c2": 34.0,
+   "c1_done": false,
+   "cost": 4986.5532,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 29.8,
+   "last_date": "2026-12-16",
+   "score": 62.0,
+   "cls": "A",
+   "report": "2026-12-16"
+  },
+  {
+   "tic": "ACP",
+   "name": "Asseco Poland",
+   "shares": 20,
+   "shares0": 20,
+   "entry": 244.0,
+   "entry_date": "2026-12-16",
+   "stop": 231.5,
+   "stop0": 231.5,
+   "c1": 254.0,
+   "c2": 268.0,
+   "c1_done": false,
+   "cost": 4889.76,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 239.1,
+   "last_date": "2026-12-16",
+   "score": 60.0,
+   "cls": "B",
+   "report": "2026-12-16"
   }
  ],
  "closed": [
@@ -447,6 +461,12 @@
    "equity": 99544.53,
    "cash": 89597.65,
    "invested": 9946.88
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 99271.51,
+   "cash": 82290.19,
+   "invested": 16981.32
   }
  ],
  "log": [
@@ -601,6 +621,18 @@
   {
    "date": "2026-12-16",
    "text": "Zlecenie kupna ACP: 20 szt., limit 244, stop 231.5, C1 254, C2 268 (suma 60, klasa B)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Sprzedaż ALE: 36 szt. po 71.5 (cel 1)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Kupno APR: 167 szt. po 29.8 (limit 29.8, stop 27.3)"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Kupno ACP: 20 szt. po 244 (limit 244, stop 231.5)"
   }
  ],
  "next_id": 16
