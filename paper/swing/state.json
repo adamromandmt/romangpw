@@ -18,24 +18,24 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 82290.18583999999,
- "processed_through": "2026-12-18",
+ "cash": 79903.92311999999,
+ "processed_through": "2026-12-21",
  "orders": [
   {
-   "id": 16,
-   "tic": "PCO",
-   "name": "Pepco Group",
-   "shares": 96,
-   "limit": 51.5,
-   "zone_lo": 50.0,
-   "stop": 48.3,
-   "c1": 55.5,
-   "c2": 58.5,
-   "score": 67.0,
+   "id": 17,
+   "tic": "CAR",
+   "name": "Inter Cars",
+   "shares": 4,
+   "limit": 1090.0,
+   "zone_lo": 1060.0,
+   "stop": 1025.0,
+   "c1": 1148.0,
+   "c2": 1220.0,
+   "score": 64.0,
    "cls": "B",
-   "report": "2026-12-21",
-   "valid_from": "2026-12-21",
-   "expires": "2026-12-27",
+   "report": "2026-12-22",
+   "valid_from": "2026-12-22",
+   "expires": "2026-12-28",
    "checked_through": null
   }
  ],
@@ -62,8 +62,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 72.66,
-   "last_date": "2026-12-18",
+   "last_close": 73.4,
+   "last_date": "2026-12-21",
    "score": 63.0,
    "cls": "B",
    "report": "2026-12-14"
@@ -83,8 +83,8 @@
    "cost": 4793.568,
    "realized": 0.0,
    "legs": [],
-   "last_close": 296.8,
-   "last_date": "2026-12-18",
+   "last_close": 311.5,
+   "last_date": "2026-12-21",
    "score": 60.0,
    "cls": "A",
    "report": "2026-12-15"
@@ -104,8 +104,8 @@
    "cost": 4986.5532,
    "realized": 0.0,
    "legs": [],
-   "last_close": 30.6,
-   "last_date": "2026-12-18",
+   "last_close": 30.75,
+   "last_date": "2026-12-21",
    "score": 62.0,
    "cls": "A",
    "report": "2026-12-16"
@@ -113,23 +113,51 @@
   {
    "tic": "ACP",
    "name": "Asseco Poland",
-   "shares": 20,
+   "shares": 10,
    "shares0": 20,
    "entry": 244.0,
    "entry_date": "2026-12-16",
-   "stop": 231.5,
+   "stop": 244.0,
    "stop0": 231.5,
    "c1": 254.0,
    "c2": 268.0,
-   "c1_done": false,
+   "c1_done": true,
    "cost": 4889.76,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 246.3,
-   "last_date": "2026-12-18",
+   "realized": 2534.92,
+   "legs": [
+    {
+     "date": "2026-12-21",
+     "qty": 10,
+     "price": 254.0,
+     "reason": "cel 1"
+    }
+   ],
+   "last_close": 257.0,
+   "last_date": "2026-12-21",
    "score": 60.0,
    "cls": "B",
    "report": "2026-12-16"
+  },
+  {
+   "tic": "PCO",
+   "name": "Pepco Group",
+   "shares": 96,
+   "shares0": 96,
+   "entry": 51.16,
+   "entry_date": "2026-12-21",
+   "stop": 48.3,
+   "stop0": 48.3,
+   "c1": 55.5,
+   "c2": 58.5,
+   "c1_done": false,
+   "cost": 4921.18272,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 49.48,
+   "last_date": "2026-12-21",
+   "score": 67.0,
+   "cls": "B",
+   "report": "2026-12-21"
   }
  ],
  "closed": [
@@ -491,6 +519,12 @@
    "equity": 99690.95,
    "cash": 82290.19,
    "invested": 17400.76
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 99985.65,
+   "cash": 79903.92,
+   "invested": 20081.73
   }
  ],
  "log": [
@@ -661,7 +695,19 @@
   {
    "date": "2026-12-21",
    "text": "Zlecenie kupna PCO: 96 szt., limit 51.5, stop 48.3, C1 55.5, C2 58.5 (suma 67, klasa B)"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Sprzedaż ACP: 10 szt. po 254 (cel 1)"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Kupno PCO: 96 szt. po 51.16 (limit 51.5, stop 48.3)"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Zlecenie kupna CAR: 4 szt., limit 1090, stop 1025, C1 1148, C2 1220 (suma 64, klasa B)"
   }
  ],
- "next_id": 17
+ "next_id": 18
 }
