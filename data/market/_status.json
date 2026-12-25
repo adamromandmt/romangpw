@@ -174,12 +174,13 @@
  "repaired_bars": 0,
  "resolvable": 156,
  "rows_min": 103,
- "run_utc": "2026-12-24T07:22:08Z",
- "sessions_fetched_now": 2,
+ "run_utc": "2026-12-25T07:38:23Z",
+ "sessions_fetched_now": 1,
  "sessions_known": 293,
  "sessions_pending": 0,
  "sessions_without_file_now": [
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "short_history_under_200": [
   "NWA",
