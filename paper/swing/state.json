@@ -18,73 +18,69 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 79903.92311999999,
- "processed_through": "2026-12-21",
+ "cash": 87639.74552,
+ "processed_through": "2026-12-23",
  "orders": [
   {
-   "id": 17,
-   "tic": "CAR",
-   "name": "Inter Cars",
-   "shares": 4,
-   "limit": 1090.0,
-   "zone_lo": 1060.0,
-   "stop": 1025.0,
-   "c1": 1148.0,
-   "c2": 1220.0,
-   "score": 64.0,
+   "id": 18,
+   "tic": "GPW",
+   "name": "GPW SA",
+   "shares": 50,
+   "limit": 99.0,
+   "zone_lo": 97.0,
+   "stop": 94.3,
+   "c1": 102.9,
+   "c2": 109.9,
+   "score": 60.0,
    "cls": "B",
-   "report": "2026-12-22",
-   "valid_from": "2026-12-22",
-   "expires": "2026-12-28",
+   "report": "2026-12-28",
+   "valid_from": "2026-12-28",
+   "expires": "2027-01-03",
+   "checked_through": null
+  },
+  {
+   "id": 19,
+   "tic": "PGE",
+   "name": "PGE",
+   "shares": 306,
+   "limit": 16.3,
+   "zone_lo": 16.0,
+   "stop": 15.45,
+   "c1": 16.87,
+   "c2": 17.57,
+   "score": 60.0,
+   "cls": "B",
+   "report": "2026-12-28",
+   "valid_from": "2026-12-28",
+   "expires": "2027-01-03",
    "checked_through": null
   }
  ],
  "positions": [
   {
-   "tic": "ALE",
-   "name": "Allegro",
-   "shares": 36,
-   "shares0": 72,
-   "entry": 68.6,
-   "entry_date": "2026-12-14",
-   "stop": 68.6,
-   "stop0": 65.0,
-   "c1": 71.5,
-   "c2": 75.0,
-   "c1_done": true,
-   "cost": 4949.078399999999,
-   "realized": 2568.852,
-   "legs": [
-    {
-     "date": "2026-12-16",
-     "qty": 36,
-     "price": 71.5,
-     "reason": "cel 1"
-    }
-   ],
-   "last_close": 73.4,
-   "last_date": "2026-12-21",
-   "score": 63.0,
-   "cls": "B",
-   "report": "2026-12-14"
-  },
-  {
    "tic": "CDR",
    "name": "CD Projekt",
-   "shares": 16,
+   "shares": 8,
    "shares0": 16,
    "entry": 299.0,
    "entry_date": "2026-12-15",
-   "stop": 281.0,
+   "stop": 299.0,
    "stop0": 281.0,
    "c1": 312.0,
    "c2": 332.0,
-   "c1_done": false,
+   "c1_done": true,
    "cost": 4793.568,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 311.5,
-   "last_date": "2026-12-21",
+   "realized": 2491.008,
+   "legs": [
+    {
+     "date": "2026-12-22",
+     "qty": 8,
+     "price": 312.0,
+     "reason": "cel 1"
+    }
+   ],
+   "last_close": 308.9,
+   "last_date": "2026-12-23",
    "score": 60.0,
    "cls": "A",
    "report": "2026-12-15"
@@ -104,8 +100,8 @@
    "cost": 4986.5532,
    "realized": 0.0,
    "legs": [],
-   "last_close": 30.75,
-   "last_date": "2026-12-21",
+   "last_close": 31.0,
+   "last_date": "2026-12-23",
    "score": 62.0,
    "cls": "A",
    "report": "2026-12-16"
@@ -132,32 +128,39 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 257.0,
-   "last_date": "2026-12-21",
+   "last_close": 260.8,
+   "last_date": "2026-12-23",
    "score": 60.0,
    "cls": "B",
    "report": "2026-12-16"
   },
   {
-   "tic": "PCO",
-   "name": "Pepco Group",
-   "shares": 96,
-   "shares0": 96,
-   "entry": 51.16,
-   "entry_date": "2026-12-21",
-   "stop": 48.3,
-   "stop0": 48.3,
-   "c1": 55.5,
-   "c2": 58.5,
-   "c1_done": false,
-   "cost": 4921.18272,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 49.48,
-   "last_date": "2026-12-21",
-   "score": 67.0,
+   "tic": "CAR",
+   "name": "Inter Cars",
+   "shares": 2,
+   "shares0": 4,
+   "entry": 1090.0,
+   "entry_date": "2026-12-22",
+   "stop": 1090.0,
+   "stop0": 1025.0,
+   "c1": 1148.0,
+   "c2": 1220.0,
+   "c1_done": true,
+   "cost": 4368.72,
+   "realized": 2291.408,
+   "legs": [
+    {
+     "date": "2026-12-23",
+     "qty": 2,
+     "price": 1148.0,
+     "reason": "cel 1"
+    }
+   ],
+   "last_close": 1126.0,
+   "last_date": "2026-12-23",
+   "score": 64.0,
    "cls": "B",
-   "report": "2026-12-21"
+   "report": "2026-12-22"
   }
  ],
  "closed": [
@@ -367,6 +370,66 @@
    "score": 62.0,
    "cls": "B",
    "report": "2026-11-12"
+  },
+  {
+   "tic": "ALE",
+   "name": "Allegro",
+   "shares": 72,
+   "entry": 68.6,
+   "entry_date": "2026-12-14",
+   "exit_date": "2026-12-23",
+   "exit_reason": "cel 2",
+   "stop0": 65.0,
+   "c1": 71.5,
+   "c2": 75.0,
+   "pnl": 314.37,
+   "pnl_pct": 6.35,
+   "r": 1.21,
+   "days": 9,
+   "legs": [
+    {
+     "date": "2026-12-16",
+     "qty": 36,
+     "price": 71.5,
+     "reason": "cel 1"
+    },
+    {
+     "date": "2026-12-23",
+     "qty": 36,
+     "price": 75.0,
+     "reason": "cel 2"
+    }
+   ],
+   "score": 63.0,
+   "cls": "B",
+   "report": "2026-12-14"
+  },
+  {
+   "tic": "PCO",
+   "name": "Pepco Group",
+   "shares": 96,
+   "entry": 51.16,
+   "entry_date": "2026-12-21",
+   "exit_date": "2026-12-23",
+   "exit_reason": "stop",
+   "stop0": 48.3,
+   "c1": 55.5,
+   "c2": 58.5,
+   "pnl": -293.66,
+   "pnl_pct": -5.97,
+   "r": -1.07,
+   "days": 2,
+   "legs": [
+    {
+     "date": "2026-12-23",
+     "qty": 96,
+     "price": 48.3,
+     "reason": "stop"
+    }
+   ],
+   "score": 67.0,
+   "cls": "B",
+   "report": "2026-12-21"
   }
  ],
  "equity": [
@@ -525,6 +588,12 @@
    "equity": 99985.65,
    "cash": 79903.92,
    "invested": 20081.73
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 100147.95,
+   "cash": 87639.75,
+   "invested": 12508.2
   }
  ],
  "log": [
@@ -707,7 +776,35 @@
   {
    "date": "2026-12-22",
    "text": "Zlecenie kupna CAR: 4 szt., limit 1090, stop 1025, C1 1148, C2 1220 (suma 64, klasa B)"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Sprzedaż CDR: 8 szt. po 312 (cel 1)"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Kupno CAR: 4 szt. po 1090 (limit 1090, stop 1025)"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Sprzedaż ALE: 36 szt. po 75 (cel 2)"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Sprzedaż PCO: 96 szt. po 48.3 (stop)"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Sprzedaż CAR: 2 szt. po 1148 (cel 1)"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Zlecenie kupna GPW: 50 szt., limit 99, stop 94.3, C1 102.9, C2 109.9 (suma 60, klasa B)"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Zlecenie kupna PGE: 306 szt., limit 16.3, stop 15.45, C1 16.87, C2 17.57 (suma 60, klasa B)"
   }
  ],
- "next_id": 18
+ "next_id": 20
 }
