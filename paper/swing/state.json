@@ -18,26 +18,9 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 87639.74552,
- "processed_through": "2026-12-23",
+ "cash": 82679.84552,
+ "processed_through": "2026-12-28",
  "orders": [
-  {
-   "id": 18,
-   "tic": "GPW",
-   "name": "GPW SA",
-   "shares": 50,
-   "limit": 99.0,
-   "zone_lo": 97.0,
-   "stop": 94.3,
-   "c1": 102.9,
-   "c2": 109.9,
-   "score": 60.0,
-   "cls": "B",
-   "report": "2026-12-28",
-   "valid_from": "2026-12-28",
-   "expires": "2027-01-03",
-   "checked_through": null
-  },
   {
    "id": 19,
    "tic": "PGE",
@@ -79,8 +62,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 308.9,
-   "last_date": "2026-12-23",
+   "last_close": 306.9,
+   "last_date": "2026-12-28",
    "score": 60.0,
    "cls": "A",
    "report": "2026-12-15"
@@ -100,8 +83,8 @@
    "cost": 4986.5532,
    "realized": 0.0,
    "legs": [],
-   "last_close": 31.0,
-   "last_date": "2026-12-23",
+   "last_close": 30.9,
+   "last_date": "2026-12-28",
    "score": 62.0,
    "cls": "A",
    "report": "2026-12-16"
@@ -128,8 +111,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 260.8,
-   "last_date": "2026-12-23",
+   "last_close": 260.6,
+   "last_date": "2026-12-28",
    "score": 60.0,
    "cls": "B",
    "report": "2026-12-16"
@@ -156,11 +139,32 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 1126.0,
-   "last_date": "2026-12-23",
+   "last_close": 1112.0,
+   "last_date": "2026-12-28",
    "score": 64.0,
    "cls": "B",
    "report": "2026-12-22"
+  },
+  {
+   "tic": "GPW",
+   "name": "GPW SA",
+   "shares": 50,
+   "shares0": 50,
+   "entry": 99.0,
+   "entry_date": "2026-12-28",
+   "stop": 94.3,
+   "stop0": 94.3,
+   "c1": 102.9,
+   "c2": 109.9,
+   "c1_done": false,
+   "cost": 4959.9,
+   "realized": 0.0,
+   "legs": [],
+   "last_close": 102.1,
+   "last_date": "2026-12-28",
+   "score": 60.0,
+   "cls": "B",
+   "report": "2026-12-28"
   }
  ],
  "closed": [
@@ -594,6 +598,12 @@
    "equity": 100147.95,
    "cash": 87639.75,
    "invested": 12508.2
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 100230.35,
+   "cash": 82679.85,
+   "invested": 17550.5
   }
  ],
  "log": [
@@ -804,6 +814,10 @@
   {
    "date": "2026-12-28",
    "text": "Zlecenie kupna PGE: 306 szt., limit 16.3, stop 15.45, C1 16.87, C2 17.57 (suma 60, klasa B)"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Kupno GPW: 50 szt. po 99 (limit 99, stop 94.3)"
   }
  ],
  "next_id": 20
