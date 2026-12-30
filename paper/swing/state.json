@@ -18,8 +18,8 @@
   "partial_frac": 0.5
  },
  "start_date": "2026-11-06",
- "cash": 82679.84552,
- "processed_through": "2026-12-28",
+ "cash": 85247.20052,
+ "processed_through": "2026-12-29",
  "orders": [
   {
    "id": 19,
@@ -36,6 +36,23 @@
    "report": "2026-12-28",
    "valid_from": "2026-12-28",
    "expires": "2027-01-03",
+   "checked_through": null
+  },
+  {
+   "id": 20,
+   "tic": "DNP",
+   "name": "Dino Polska",
+   "shares": 132,
+   "limit": 37.6,
+   "zone_lo": 36.9,
+   "stop": 35.6,
+   "c1": 39.85,
+   "c2": 41.5,
+   "score": 67.0,
+   "cls": "B",
+   "report": "2026-12-30",
+   "valid_from": "2026-12-30",
+   "expires": "2027-01-05",
    "checked_through": null
   }
  ],
@@ -62,8 +79,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 306.9,
-   "last_date": "2026-12-28",
+   "last_close": 307.2,
+   "last_date": "2026-12-29",
    "score": 60.0,
    "cls": "A",
    "report": "2026-12-15"
@@ -83,8 +100,8 @@
    "cost": 4986.5532,
    "realized": 0.0,
    "legs": [],
-   "last_close": 30.9,
-   "last_date": "2026-12-28",
+   "last_close": 31.55,
+   "last_date": "2026-12-29",
    "score": 62.0,
    "cls": "A",
    "report": "2026-12-16"
@@ -111,8 +128,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 260.6,
-   "last_date": "2026-12-28",
+   "last_close": 264.3,
+   "last_date": "2026-12-29",
    "score": 60.0,
    "cls": "B",
    "report": "2026-12-16"
@@ -139,8 +156,8 @@
      "reason": "cel 1"
     }
    ],
-   "last_close": 1112.0,
-   "last_date": "2026-12-28",
+   "last_close": 1122.0,
+   "last_date": "2026-12-29",
    "score": 64.0,
    "cls": "B",
    "report": "2026-12-22"
@@ -148,20 +165,27 @@
   {
    "tic": "GPW",
    "name": "GPW SA",
-   "shares": 50,
+   "shares": 25,
    "shares0": 50,
    "entry": 99.0,
    "entry_date": "2026-12-28",
-   "stop": 94.3,
+   "stop": 99.0,
    "stop0": 94.3,
    "c1": 102.9,
    "c2": 109.9,
-   "c1_done": false,
+   "c1_done": true,
    "cost": 4959.9,
-   "realized": 0.0,
-   "legs": [],
-   "last_close": 102.1,
-   "last_date": "2026-12-28",
+   "realized": 2567.355,
+   "legs": [
+    {
+     "date": "2026-12-29",
+     "qty": 25,
+     "price": 102.9,
+     "reason": "cel 1"
+    }
+   ],
+   "last_close": 104.5,
+   "last_date": "2026-12-29",
    "score": 60.0,
    "cls": "B",
    "report": "2026-12-28"
@@ -604,6 +628,12 @@
    "equity": 100230.35,
    "cash": 82679.85,
    "invested": 17550.5
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 100473.15,
+   "cash": 85247.2,
+   "invested": 15225.95
   }
  ],
  "log": [
@@ -818,7 +848,15 @@
   {
    "date": "2026-12-28",
    "text": "Kupno GPW: 50 szt. po 99 (limit 99, stop 94.3)"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Sprzedaż GPW: 25 szt. po 102.9 (cel 1)"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Zlecenie kupna DNP: 132 szt., limit 37.6, stop 35.6, C1 39.85, C2 41.5 (suma 67, klasa B)"
   }
  ],
- "next_id": 20
+ "next_id": 21
 }
